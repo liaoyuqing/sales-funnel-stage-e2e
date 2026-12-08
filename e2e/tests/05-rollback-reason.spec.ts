@@ -26,8 +26,8 @@ test.describe('回退阶段必须填写原因', () => {
     const saveButton = page.getByTestId('rollback-save');
     await expect(saveButton).toBeDisabled();
 
-    // 禁用态点击不触发请求，弹窗保持打开
-    await saveButton.click({ force: true });
+    // 禁用态点击不触发请求，弹窗保持打开；用 DOM 点击避免弹窗淡入动画期间的定位抖动
+    await saveButton.evaluate((node) => (node as HTMLButtonElement).click());
     await expect(dialog).toBeVisible();
     expect(patchCalls).toHaveLength(0);
 
@@ -44,6 +44,7 @@ test.describe('回退阶段必须填写原因', () => {
 
     await dialog.locator('textarea').fill('客户改期，先回到已联系继续跟进');
     await expect(saveButton).toBeEnabled();
+    await saveButton.scrollIntoViewIfNeeded();
     await saveButton.click();
     await expect(dialog).toBeHidden();
     await expect(cardsIn(page, 'contacted')).toHaveCount(1);

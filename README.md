@@ -42,6 +42,8 @@ npx playwright install chromium
 # 2. 后端虚拟环境
 python -m venv backend/.venv
 backend/.venv/Scripts/python -m pip install -r backend/requirements.txt -r backend/requirements-dev.txt
+# Windows 中文控制台（GBK 代码页）下 pip 可能因解码报 UnicodeDecodeError：
+# 先设置 $env:PYTHONUTF8='1'; $env:PYTHONIOENCODING='utf-8' 再执行上面的 pip 命令
 
 # 3. 接口用例（SQLite 临时库，自动建表与灌种子数据）
 npm run test:api
