@@ -1,0 +1,46 @@
+{
+  "captured_at": "2026-12-08T13:10:05.766Z",
+  "before": {
+    "board": "visit",
+    "waterfall": "visit"
+  },
+  "after": {
+    "board": "contacted",
+    "waterfall": "contacted"
+  },
+  "sample": {
+    "board": {
+      "id": "6f1c2a10-0001-4a00-9000-000000002805",
+      "org_id": "org-demo-0001",
+      "site_id": "site-demo-0001",
+      "title": "示例科技 · 园区会员空间招商",
+      "contact_name": "张三",
+      "owner_name": "顾问 A",
+      "stage": "visit",
+      "stage_name": "预约参观",
+      "stage_sla_days": 7,
+      "stage_entered_at": "2026-12-08T13:09:57Z",
+      "stage_deadline_at": "2026-12-15T13:09:57Z",
+      "is_overdue": false,
+      "stage_elapsed_seconds": 0,
+      "expected_amount_cents": 12000000
+    },
+    "waterfall": {
+      "id": "6f1c2a10-0001-4a00-9000-000000002805",
+      "org_id": "org-demo-0001",
+      "site_id": "site-demo-0001",
+      "title": "示例科技 · 园区会员空间招商",
+      "contact_name": "张三",
+      "owner_name": "顾问 A",
+      "stage": "visit",
+      "stage_name": "预约参观",
+      "stage_sla_days": 7,
+      "stage_entered_at": "2026-12-08T13:09:57Z",
+      "stage_deadline_at": "2026-12-15T13:09:57Z",
+      "is_overdue": false,
+      "stage_elapsed_seconds": 0,
+      "expected_amount_cents": 12000000,
+      "waterfall_bucket": "visit"
+    }
+  }
+}

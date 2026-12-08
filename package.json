@@ -1,0 +1,30 @@
+{
+  "name": "clawhunt-2805-sales-funnel-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "招商漏斗看板拖拽推进与阶段超时提醒 — Playwright E2E 用例集（被测前端 + 最小后端）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test:api": "node scripts/api-tests.mjs",
+    "e2e": "npm run build && playwright test",
+    "e2e:headed": "npm run build && playwright test --headed",
+    "e2e:report": "playwright show-report e2e/report"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tdesign-react": "1.19.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.7.2",
+    "vite": "6.0.7"
+  }
+}

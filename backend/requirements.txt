@@ -1,0 +1,7 @@
+# 运行依赖（锁定版本，与 requirements.lock.txt 一致）
+fastapi==0.115.6
+uvicorn==0.32.1
+SQLAlchemy==2.0.36
+pydantic==2.10.3
+# PostgreSQL 16 驱动（默认 SQLite 复现时不需要，但装上可直接切库）
+psycopg[binary]==3.2.3

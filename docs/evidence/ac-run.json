@@ -1,0 +1,87 @@
+{
+  "database": {
+    "dialect": "postgresql",
+    "driver": "psycopg",
+    "database": "clawhunt_2805",
+    "opportunities": 1
+  },
+  "AC1": {
+    "patch_statuses": [
+      200,
+      200
+    ],
+    "history_total": 2,
+    "entries": [
+      {
+        "from": "new",
+        "to": "contacted",
+        "operator": "顾问 A",
+        "occurred_at": "2026-12-08T13:13:59Z",
+        "dwell_seconds": 0,
+        "reason": null
+      },
+      {
+        "from": "contacted",
+        "to": "visit",
+        "operator": "顾问 A",
+        "occurred_at": "2026-12-08T18:13:59Z",
+        "dwell_seconds": 18000,
+        "reason": null
+      }
+    ]
+  },
+  "AC2": {
+    "status": 409,
+    "code": "stage_skip_forbidden",
+    "message": "不能跳级推进：需先完成「方案报价」阶段",
+    "required_stage": "proposal",
+    "stage_after": "visit",
+    "history_total_after": 2
+  },
+  "AC3": {
+    "run1": {
+      "scanned": 1,
+      "created": 1,
+      "duplicates": 0,
+      "now": "2026-12-15T19:13:59Z"
+    },
+    "run2": {
+      "scanned": 1,
+      "created": 0,
+      "duplicates": 1,
+      "now": "2026-12-15T19:13:59Z"
+    },
+    "outbox_total": 1,
+    "message": {
+      "id": "70f0a66f-62b2-4fd8-8b1b-8cf442ff315e",
+      "opportunity_id": "6f1c2a10-0001-4a00-9000-000000002805",
+      "opportunity_title": "示例科技 · 园区会员空间招商",
+      "stage": "visit",
+      "stage_label": "预约参观",
+      "owner_name": "顾问 A",
+      "deadline_at": "2026-12-15T18:13:59Z",
+      "overdue_seconds": 3600,
+      "template": "sales_stage_overdue",
+      "channel": "internal",
+      "recipient_role": "运营主管",
+      "recipient_name": "运营主管",
+      "status": "pending",
+      "created_at": "2026-12-15T19:13:59Z",
+      "handled_at": null,
+      "handled_by": null
+    }
+  },
+  "AC4": {
+    "board_stage": "visit",
+    "waterfall_stage": "visit",
+    "rollback_status": 200,
+    "board_stage_after_rollback": "contacted",
+    "waterfall_stage_after_rollback": "contacted"
+  },
+  "rollback_guard": {
+    "status": 422,
+    "code": "rollback_reason_required",
+    "message": "回退阶段必须填写原因",
+    "history_total": 3
+  }
+}

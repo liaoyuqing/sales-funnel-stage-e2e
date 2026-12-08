@@ -1,0 +1,13 @@
+
+> clawhunt-2805-sales-funnel-e2e@1.0.0 build
+> vite build
+
+vite v6.0.7 building for production...
+transforming...
+✓ 3898 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:  0.33 kB
+dist/assets/index-C22tcH8J.css   94.21 kB │ gzip: 10.73 kB
+dist/assets/index-B19bMKYA.js   285.08 kB │ gzip: 93.62 kB
+✓ built in 26.91s
